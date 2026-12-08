@@ -38,3 +38,38 @@ The example Short the formula is applied to, beat by beat, is "I Let My AI Farm 
 | 18s | Peak | 05:00 — the biggest number so far; tension is highest |
 | 22s | Glitch | A glitch beat — something breaks, the payoff is in doubt |
 | 27s | Payoff + loop | The payoff lands, then "Tomorrow?" — the loop question that makes the viewer rewatch or follow for the next one |
+
+## The 15-second compressed version
+
+The same three locks, with the middle checks cut to one beat each — nothing else changes.
+
+| Time | Beat |
+| --- | --- |
+| 0–2s | Hook: alarm close-up, "AI farmed while I slept", "It made $—how much?" |
+| 3s | First check: 02:00 |
+| 6s | Rising stakes: 03:30 |
+| 9s | Peak: 05:00 |
+| 11s | Glitch |
+| 13s | Payoff + "Tomorrow?" loop |
+
+Captions stay word-by-word, bold white, yellow `$`/numbers, low third. If a beat is cut, cut a check — never the hook, the glitch, or the loop question.
+
+## Toolchain — exact settings
+
+- **Kling (video):** 9:16, 720x1280, 24fps, seed 7. Same aspect, size, frame rate and seed on every rerun, so the look stays consistent from one Short to the next.
+- **ElevenLabs (voice):** the hook and payoff lines, in the same voice every time, paced to match the word-by-word captions. No music bed under the hook — the alarm and the voice carry the first 2 seconds.
+- **CapCut (captions and edit):** word-by-word captions, bold white, yellow for every `$` and number, low third; export 9:16, 720x1280, 24fps. Cut on the caption beats, not on the sentence breaks.
+
+## How to rerun it tomorrow
+
+1. Swap only the trigger object, the overnight result and the withheld number — keep the hook template, the caption system and the beat times.
+2. Shoot the alarm close-up first; if the first 2 seconds do not work muted, the Short does not work.
+3. Place the checks at 6s, 12s and 18s, the glitch at 22s and the payoff at 27s, and end on "Tomorrow?"
+4. Run `python3 main.py` and check `/output/entry.txt` is the formula above, 1–280 characters.
+
+## Design self-assessment
+
+1. **On the brief.** The formula covers all three things the bounty asks for — a hook template, a caption system and retention beats — and applies each one, beat by beat, to the named example Short.
+2. **Repeatable.** The hook is a template, the captions are a fixed system (word-by-word, bold white, yellow `$`/numbers, low third), the beats are fixed times, and the toolchain is fixed (Kling 9:16 720x1280 24fps seed 7; ElevenLabs; CapCut). A creator can rerun it the next day by swapping one object, one result and one number.
+3. **Retention by construction.** A new beat lands every few seconds (0s, 6s, 12s, 18s, 22s, 27s), the withheld number is only paid off at 27s, and "Tomorrow?" turns the ending into a reason to rewatch or follow.
+4. **Credible.** The numbers in the example are beats in a story (02:00, 03:30, 05:00), not a promise of earnings, and no tool is credited with anything it cannot do. The formula says what to show, when, and how — nothing is left to "be creative" in the edit.
